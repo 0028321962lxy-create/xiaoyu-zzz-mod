@@ -4,6 +4,14 @@
 
 ---
 
+## ⬇️ 下载 / Download
+
+**[👉 点这里下载安装包 (74 MB)](https://github.com/0028321962lxy-create/xiaoyu-zzz-mod/releases/download/v1.0.0/xiaoyu-zzz-mod-setup-1.0.0.exe)**
+
+双击安装即可，默认装到 `D:\小鱼ZZZ Mod\`，无需管理员权限。
+
+---
+
 ## English
 
 A lightweight, standalone mod manager for **Zenless Zone Zero** with a built-in
@@ -16,7 +24,7 @@ launcher (no need to open XXMI Launcher every time).
 - ✅ **Enable / disable mods** with one click
 - 🚀 **Launch the game with mods injected** — our own injector, not XXMI Launcher
 - ⚡ **Hot-reload**: press `F10` in-game to apply changes instantly (no restart)
-- 📦 Single-file EXE — no Python required
+- 📦 Standalone installer — no Python required
 
 ### Requirements
 
@@ -31,7 +39,7 @@ launcher (no need to open XXMI Launcher every time).
 
 ### Usage
 
-1. Download `小鱼ZZZMod.exe` from the [Releases](../../releases) page.
+1. Download the [installer](https://github.com/0028321962lxy-create/xiaoyu-zzz-mod/releases/download/v1.0.0/xiaoyu-zzz-mod-setup-1.0.0.exe) from the [Releases](../../releases) page.
 2. Run it (administrator is required for the launcher).
 3. Click **▶ 启动游戏** to launch the game with mods injected.
 4. Browse mods, click **启用 / 禁用** to toggle them.
