@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.manifest
+
+# 资源（体积大，不进仓库）
+assets/thumbs/
+data/mods.json
+
+# 发布包
+release/
+*.zip
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log
+b*_out.log
+b*_err.log
+
+# 本地配置
+data/update_url.txt
+.last_release.json
