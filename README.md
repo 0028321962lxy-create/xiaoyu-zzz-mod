@@ -6,7 +6,7 @@
 
 ## ⬇️ 下载 / Download
 
-**[👉 点这里下载安装包 (74 MB)](https://github.com/0028321962lxy-create/xiaoyu-zzz-mod/releases/download/v1.0.0/xiaoyu-zzz-mod-setup-1.0.0.exe)**
+**[👉 点这里下载安装包 (103 MB)](https://github.com/0028321962lxy-create/xiaoyu-zzz-mod/releases/download/v1.0.0/xiaoyu-zzz-mod-setup-1.0.0.exe)**
 
 双击安装即可，默认装到 `D:\小鱼ZZZ Mod\`，无需管理员权限。
 
